@@ -1,5 +1,9 @@
 # Tiny checkers engine (4 KB Python)
 
+[![The strongest checkers engine in 4 KB of Python, 1 December 2026](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Urdemonlord/checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Urdemonlord/checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
 A checkers engine in 4,058 bytes of Python 3.13 (stdlib only) for
 `tiny-checkers-01-run-20261201`: the strongest checkers engine in 4 KB.
 
